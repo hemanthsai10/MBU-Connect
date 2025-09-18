@@ -1,70 +1,113 @@
-# Getting Started with Create React App
+# ✨ MBU-Connect 🚗
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+MBU-Connect is a smart transportation management system for Mohan Babu University (MBU) students. It ensures real-time availability, fair pricing, and efficient ride sharing between MBU and key destinations like Tirupati, bus/railway stations, malls, and movie halls.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Problem Statement
 
-### `npm start`
+Transportation for MBU students is often unorganized and unpredictable:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- 🎉 **Holidays & Festivals:** Hundreds of students travel at once → auto shortages & unfair pricing  
+- ⏳ **Short Breaks:** Few students travel → drivers idle, students stranded  
+- 🌙 **Night-time Travel:** Returning students struggle → no available autos  
+- 💰 **Fare Transparency:** Confusing fares → frustration for students  
+- ⚡ **Challenge:** Build a real-time smart system to balance demand & supply, ensure fair pricing, and improve the experience for students and drivers.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 💡 Solution: MBU-Connect
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+MBU-Connect addresses these issues with:
 
-### `npm run build`
+- 📝 **Booking System:** Students can book rides in real-time  
+- 🗺️ **Ride Tracking:** Monitor auto availability and routes  
+- 🚗 **Ride Sharing:** Optimize shared rides to save costs  
+- 💵 **Fair Pricing:** Transparent fare calculation  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🤖 AI & Analytics
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Predict peak travel times  
+- Notify students about availability  
+- Optimize auto allocation  
+- Analyze travel patterns for planning  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🔹 Domains & Applications
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+| Domain            | Application |
+|------------------|------------|
+| Web / App Development | Booking |
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🚀 Features
 
-## Learn More
+- Real-time booking & tracking  
+- Dynamic ride sharing & route optimization  
+- Transparent fare calculation  
+- Predictive analytics for demand  
+- Dashboard for students & drivers  
+- Mobile-friendly interface  
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🛠 Installation
 
-### Code Splitting
+1️⃣ **Clone the repository**  
+```
+git clone https://github.com/hemanthsai10/MBU-Connect.git
+cd MBU-Connect
+```
+2️⃣ Install dependencies
+```
+npm install
+```
+3️⃣ Start the development server
+```
+npm start
+```
+Open http://localhost:3000 in your browser
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# 📂 Folder Structure
+```
+MBU-Connect/
+├── public/               # Static assets
+├── src/                  # Source code
+│   ├── components/       # Reusable UI components
+│   ├── pages/            # Application pages
+│   └── App.js            # Main entry point
+├── .gitignore            # Git ignore rules
+├── package.json          # Project metadata & dependencies
+├── package-lock.json     # Dependency lock file
+├── tailwind.config.js    # Tailwind CSS configuration
+└── postcss.config.js     # PostCSS configuration
+```
+# 🛠 Technologies Used
+- React – Component-based UI library
 
-### Analyzing the Bundle Size
+- Tailwind CSS – Utility-first CSS framework
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- PostCSS – CSS transformations
 
-### Making a Progressive Web App
+- Node.js & npm – Runtime and package management
+  
+# 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+1. Fork the repository
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+2. Create a new branch:
+```
+git checkout -b feature-name
+```
+3. Commit your changes:
+```
+git commit -m "Add feature"
+```
+4. Push the branch:
+```
+git push origin feature-name
+```
+5. Open a Pull Request
